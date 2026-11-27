@@ -1,0 +1,6 @@
+{
+  "name": "CineMatch AI — Smart Movie Curator",
+  "description": "An AI-powered, spoiler-free film curator that recommends tailored movies by genre, mood, cinema industry, and era.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
